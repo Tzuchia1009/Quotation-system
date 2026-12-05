@@ -1,5 +1,7 @@
 # Quotation-system｜好報價
 
+[**開啟好報價網頁**](https://tzuchia1009.github.io/Quotation-system/)
+
 報價單自動化管理系統，支援快速建立、追蹤與匯出客戶報價單。
 
 - `docs/index.html` 是可直接開啟的網頁版，也是 GitHub Pages 的入口。報價、公司資料及草稿存在目前使用的瀏覽器，可用 JSON 備份與移轉。
